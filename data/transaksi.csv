@@ -1,0 +1,9 @@
+id;tipe;idBarang;namaBarang;jumlah;tanggal;keterangan
+TRX001;Pembelian;BRG001;Laptop Lenovo ThinkPad;5;2025-11-10;PT Maju Elektronik
+TRX002;Pembelian;BRG003;Pulpen Pilot (box);30;2025-12-05;CV Sinar ATK
+TRX003;Pembelian;BRG008;Kertas A4 (rim);50;2026-01-15;CV Kertas Nusantara
+TRX004;Pembelian;BRG005;Kursi Kerja;12;2026-02-20;Toko Mebel Jaya
+TRX005;Peminjaman;BRG001;Laptop Lenovo ThinkPad;2;2026-03-03;Budi Santoso
+TRX006;Peminjaman;BRG004;Stapler Max;3;2026-03-18;Siti Rahma
+TRX007;Pengembalian;BRG004;Stapler Max;1;2026-04-02;Siti Rahma
+TRX008;Pembelian;BRG007;Sapu dan Pel Set;5;2026-04-25;PT Bersih Sejahtera

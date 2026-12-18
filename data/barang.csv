@@ -1,0 +1,9 @@
+id;nama;idKategori;baik;rusak;diperbaiki;dipinjam
+BRG001;Laptop Lenovo ThinkPad;KTG01;3;0;0;2
+BRG002;Proyektor Epson;KTG01;1;0;1;0
+BRG003;Pulpen Pilot (box);KTG02;20;0;0;0
+BRG004;Stapler Max;KTG02;0;1;0;2
+BRG005;Kursi Kerja;KTG03;10;2;0;0
+BRG006;Meja Rapat;KTG03;1;1;0;0
+BRG007;Sapu dan Pel Set;KTG04;5;0;0;0
+BRG008;Kertas A4 (rim);KTG05;40;0;0;0
